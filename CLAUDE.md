@@ -1,0 +1,63 @@
+# Tarpitha — instructions for Claude
+
+tarpitha.com is a static GitHub Pages site. `index.html` renders every lesson in
+`lessons.json`, sorted newest date first. GitHub Pages serves the `main` branch,
+so a lesson is live 1–2 minutes after it lands on `main`.
+
+## The usual request: "add this lesson"
+
+The owner sends one lesson a day, often from their phone, sometimes loosely
+formatted, e.g.:
+
+```
+Title: …
+Theme: …          (optional)
+Lesson: …
+Date: …           (optional)
+Image: …          (optional URL)
+```
+
+To add it:
+
+1. Insert a new object at the **top** of the array in `lessons.json`:
+   ```json
+   {
+     "id": <highest existing id + 1>,
+     "date": "<YYYY-MM-DD>",
+     "theme": "<one of the themes below>",
+     "title": "<title>",
+     "image": "<image URL>",
+     "body": "<paragraphs separated by \n\n>"
+   }
+   ```
+2. **id** — highest existing `id` + 1. Never reuse or renumber ids.
+3. **date** — the date the owner gives; otherwise today's date. If a lesson
+   with that date already exists, ask whether to replace it or use the next day.
+4. **theme** — exactly one of: `Equanimity`, `Attention`, `Belonging`,
+   `Impermanence`, `Character`. If none is given, pick the best fit and say
+   which you chose.
+5. **title / body** — keep the owner's words. Fix only obvious typos and
+   punctuation; don't rewrite, add to, or "improve" the message. If they send
+   only a quote with no body, ask whether to publish it as-is or have you draft
+   a short body for their approval. Split paragraphs with `\n\n`.
+6. **image** — use the URL the owner sends if any. Otherwise choose a calm,
+   fitting Unsplash photo in the same format as existing entries
+   (`https://images.unsplash.com/photo-…?w=1200&q=80&auto=format&fit=crop`),
+   check it returns HTTP 200 with `curl -sI`, and don't reuse one already in the
+   file. If you can't verify a URL, leave out the `image` field (the page has a
+   fallback picture).
+7. Validate: `python3 -m json.tool lessons.json > /dev/null`.
+8. Commit with the message `Add lesson <id>: <short title>` and push to `main`.
+   If pushing to `main` is refused, push a branch, open a pull request, and tell
+   the owner it must be merged before the lesson goes live.
+9. Reply briefly: id, date, theme, title, and that it will be live at
+   https://tarpitha.com in 1–2 minutes.
+
+Several lessons in one message → add each as its own entry, oldest first, so
+the newest ends up at the top.
+
+## Other rules
+
+- Don't edit `index.html`, `CNAME` or `README.md` unless asked.
+- Keep `lessons.json` as valid JSON, 2-space indentation, non-ASCII characters
+  (—, ’, etc.) kept as they are.

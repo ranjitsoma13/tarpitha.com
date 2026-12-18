@@ -1,6 +1,6 @@
 # Tarpitha
 
-**Wisdom to live well** — a weekly collection of life lessons and timeless insights.
+**Wisdom to live well** — a daily collection of life lessons and timeless insights.
 
 🌐 Live at [tarpitha.com](https://tarpitha.com)
 
@@ -8,11 +8,25 @@
 
 ## How it works
 
-The site is a single HTML page (`index.html`) that reads all lessons from `lessons.json`. No code changes are needed to publish new content — just update the JSON file each week.
+The site is a single HTML page (`index.html`) that reads all lessons from `lessons.json`. No code changes are needed to publish new content — just update the JSON file.
 
 ---
 
-## Adding a new lesson every week
+## Adding a new lesson every day
+
+### From your phone (easiest)
+
+Open the Claude app, start a Claude Code session on this repo, and send the lesson:
+
+```
+Title: …
+Theme: …   (optional)
+Lesson: …
+```
+
+Claude follows `CLAUDE.md`: it adds the entry to `lessons.json` with the next id and today's date, commits, and pushes. The site updates within 1–2 minutes.
+
+### By hand on GitHub
 
 1. Open `lessons.json` in this repo
 2. Click the **pencil icon** (Edit)
@@ -32,7 +46,7 @@ The site is a single HTML page (`index.html`) that reads all lessons from `lesso
 5. tarpitha.com updates within 1–2 minutes ✅
 
 ### Rules to follow
-- `id` — increment by 1 each week (1, 2, 3 …)
+- `id` — increment by 1 for each lesson (1, 2, 3 …)
 - `date` — use the format `YYYY-MM-DD`
 - `theme` — pick one: Equanimity, Attention, Belonging, Impermanence, Character
 - `body` — separate paragraphs with `\n\n`
@@ -44,7 +58,8 @@ The site is a single HTML page (`index.html`) that reads all lessons from `lesso
 ```
 tarpitha.com/
 ├── index.html       # The website (do not edit unless redesigning)
-├── lessons.json     # All lessons — edit this every week
+├── lessons.json     # All lessons — edit this every day
+├── CLAUDE.md        # How Claude adds lessons
 ├── CNAME            # Points the domain to GitHub Pages
 └── README.md        # This file
 ```
