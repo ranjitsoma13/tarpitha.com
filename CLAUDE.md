@@ -31,8 +31,13 @@ To add it:
    }
    ```
 2. **id** — highest existing `id` + 1. Never reuse or renumber ids.
-3. **date** — the date the owner gives; otherwise today's date. If a lesson
-   with that date already exists, ask whether to replace it or use the next day.
+3. **date** — the date the owner gives; otherwise today's date (owner's
+   local time, US Pacific). Every lesson must have a **unique** date — never
+   give two lessons the same date. If today is already taken (several lessons
+   sent in one day), re-date the most recent lessons one day apart counting
+   back from today (newest = today), never earlier than the day after the last
+   older lesson; if that's impossible, use the next free future day. Mention
+   any re-dating in your reply.
 4. **theme** — exactly one of: `Equanimity`, `Attention`, `Belonging`,
    `Impermanence`, `Character`. If none is given, pick the best fit and say
    which you chose.
