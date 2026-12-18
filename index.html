@@ -339,6 +339,14 @@
       color: var(--gold);
     }
     .footer-note { font-size: 0.75rem; }
+    .footer-social { display: flex; gap: 1.4rem; font-size: 0.8rem; letter-spacing: 0.08em; }
+    .footer-social a { color: var(--gold); text-decoration: none; }
+    .footer-social a:hover { text-decoration: underline; }
+    .modal-watch { margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid rgba(0,0,0,0.08); font-size: 0.85rem; color: var(--soft); }
+    .modal-watch:empty { display: none; }
+    .modal-watch a { color: var(--gold); text-decoration: none; font-weight: 500; margin-left: 0.8rem; }
+    .modal-watch a:hover { text-decoration: underline; }
+    @media (max-width: 700px) { .nav-social { display: none; } .footer-social { flex-direction: column; gap: 0.5rem; } }
 
     /* ── MODAL ── */
     .modal-overlay {
@@ -396,6 +404,8 @@
       <li><a href="#lesson">Today</a></li>
       <li><a href="#archive">Archive</a></li>
       <li><a href="#newsletter">Letters</a></li>
+      <li class="nav-social"><a href="https://www.tiktok.com/@divinetarpitha" target="_blank" rel="noopener">TikTok</a></li>
+      <li class="nav-social"><a href="https://www.youtube.com/channel/UCOTMuINMGWLBFeUfH2wzY1g" target="_blank" rel="noopener">YouTube</a></li>
     </ul>
   </nav>
 
@@ -489,6 +499,10 @@
 
   <footer>
     <span class="footer-wordmark">Tarpitha</span>
+    <span class="footer-social">
+      <a href="https://www.tiktok.com/@divinetarpitha" target="_blank" rel="noopener">TikTok @divinetarpitha</a>
+      <a href="https://www.youtube.com/channel/UCOTMuINMGWLBFeUfH2wzY1g" target="_blank" rel="noopener">YouTube · Tarpitha</a>
+    </span>
     <span class="footer-note">© 2026 Tarpitha · Wisdom to live well</span>
   </footer>
 
@@ -501,6 +515,7 @@
         <span class="modal-tag" id="modal-tag"></span>
         <h2 class="modal-title" id="modal-title"></h2>
         <div class="modal-text" id="modal-text"></div>
+        <div class="modal-watch" id="modal-watch"></div>
       </div>
     </div>
   </div>
@@ -589,6 +604,10 @@
       document.getElementById('modal-tag').textContent = l.theme + ' · ' + formatDate(l.date);
       document.getElementById('modal-title').textContent = l.title;
       document.getElementById('modal-text').innerHTML = l.body.split('\n\n').map(p => `<p>${p.trim()}</p>`).join('');
+      const watch = [['tiktok', 'TikTok'], ['youtube', 'YouTube']]
+        .filter(([k]) => l[k])
+        .map(([k, name]) => `<a href="${l[k]}" target="_blank" rel="noopener">${name} ↗</a>`).join('');
+      document.getElementById('modal-watch').innerHTML = watch ? 'Watch this lesson:' + watch : '';
       document.getElementById('modal').classList.add('open');
       document.body.style.overflow = 'hidden';
     }
