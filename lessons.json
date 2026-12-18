@@ -1,5 +1,21 @@
 [
   {
+    "id": 30,
+    "date": "2026-12-21",
+    "theme": "Character",
+    "title": "A genuine person will be honest, no matter how painful the truth is. A coward hides behind lies and deceit.",
+    "image": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=1200&q=80&auto=format&fit=crop",
+    "body": "A genuine person values truth over comfort. Even when the truth is difficult, they choose honesty because it builds trust, integrity, and respect.\n\nA coward, on the other hand, often hides behind lies and deceit to avoid responsibility, criticism, or consequences. While lies may provide a temporary escape, they ultimately weaken character and destroy trust.\n\nHonesty does not have to be harsh. Truth spoken with kindness is still truth; the aim is never to wound, only to refuse to mislead.\n\nIn essence: honesty requires courage; deceit often reflects fear."
+  },
+  {
+    "id": 29,
+    "date": "2026-12-20",
+    "theme": "Equanimity",
+    "title": "Gratitude makes sense of our past, brings peace for today, and creates a vision for tomorrow.",
+    "image": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1200&q=80&auto=format&fit=crop",
+    "body": "Gratitude connects our timeline — past, present, and future — into a steady, constructive perspective.\n\nMakes sense of our past: Looking back with appreciation helps you reframe setbacks, lessons, and difficult chapters as meaningful stepping stones rather than wasted time or lingering regret.\n\nBrings peace for today: Focusing on what you already have and value quiets comparison and anxiety, grounding you in the present moment.\n\nCreates a vision for tomorrow: A calm, appreciative mindset builds confidence and clarity, making it easier to set intentional goals and move forward with hope.\n\nIt need not be grand. Simply naming three things you are thankful for at the end of each day can slowly change how you see all three.\n\nIn essence: gratitude turns history into wisdom, the present into contentment, and the future into possibility."
+  },
+  {
     "id": 28,
     "date": "2026-12-19",
     "theme": "Belonging",
