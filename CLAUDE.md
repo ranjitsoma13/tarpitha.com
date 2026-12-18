@@ -75,3 +75,14 @@ the newest ends up at the top.
 - Don't edit `index.html`, `CNAME` or `README.md` unless asked.
 - Keep `lessons.json` as valid JSON, 2-space indentation, non-ASCII characters
   (—, ’, etc.) kept as they are.
+
+## Social posting (TikTok + YouTube via Buffer)
+
+- A daily scheduled task ("tarpitha-social-queue", 9 pm Pacific, on the owner's
+  computer) queues the next day's posts: TikTok at 8 am and 8 pm, YouTube at
+  8 am only (Buffer allows YouTube one post a day). 8 am = newest unposted
+  lesson; 8 pm = next older lesson from the backlog.
+- Videos: `python3 -I social/make_video.py <id>` → `social/out/` (not committed).
+- `social/posts.json` tracks scheduled Buffer post ids and published URLs.
+- Published video URLs go into the lesson's `tiktok` / `youtube` fields; the
+  lesson popup on the site shows "Watch this lesson" links for them.
