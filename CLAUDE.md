@@ -36,10 +36,19 @@ To add it:
 4. **theme** — exactly one of: `Equanimity`, `Attention`, `Belonging`,
    `Impermanence`, `Character`. If none is given, pick the best fit and say
    which you chose.
-5. **title / body** — keep the owner's words. Fix only obvious typos and
-   punctuation; don't rewrite, add to, or "improve" the message. If they send
-   only a quote with no body, ask whether to publish it as-is or have you draft
-   a short body for their approval. Split paragraphs with `\n\n`.
+5. **title / body** — English only. If the owner sends a translation
+   (e.g. Malayalam) alongside the English, drop the translation entirely;
+   if they send only a non-English lesson, translate it to English.
+   - Check grammar, spelling, punctuation and completeness; fix anything off.
+   - Keep the owner's message, voice and structure. You may add a little
+     detail that deepens the meaning — a clarifying sentence, a concrete
+     everyday example, or a short reflection — but don't overdo it: roughly
+     one or two added sentences, no new themes, no preaching, no clichés.
+   - Keep a closing "In essence: …" line if the owner gives one.
+   - If they send only a quote with no body, write a short body (2–3 short
+     paragraphs) in the same style as existing lessons.
+   - In your reply, say briefly what you added or changed.
+   - Split paragraphs with `\n\n`.
 6. **image** — use the URL the owner sends if any. Otherwise choose a calm,
    fitting Unsplash photo in the same format as existing entries
    (`https://images.unsplash.com/photo-…?w=1200&q=80&auto=format&fit=crop`),
