@@ -5,7 +5,20 @@
   },
   "backlog_next": 2,
   "scheduled": [
-    {"lesson": 30, "slot": "2026-12-18T08:00:00-08:00", "tiktok": "6b24ddbf87fe2d6a447456ed", "youtube": "6b24ddbf93eccca857bcaf56"},
-    {"lesson": 1, "slot": "2026-12-18T20:00:00-08:00", "tiktok": "6b24ddc087fe2d6a447456ff", "youtube": null}
+    {
+      "lesson": 30,
+      "slot": "2026-12-18T08:00:00-08:00",
+      "tiktok": "6b24ddbf87fe2d6a447456ed",
+      "youtube": "6b24ddbf93eccca857bcaf56",
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7720675284114050318",
+      "youtube_url": "https://www.youtube.com/shorts/QxO3hcJkemg"
+    },
+    {
+      "lesson": 1,
+      "slot": "2026-12-18T20:00:00-08:00",
+      "tiktok": "6b24ddc087fe2d6a447456ff",
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7720860099417279757"
+    }
   ]
 }
