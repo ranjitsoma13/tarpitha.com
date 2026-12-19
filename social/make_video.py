@@ -2,9 +2,12 @@
 """Render a 1080x1920 short video for a Tarpitha lesson (TikTok / YouTube Shorts).
 
 Usage: python3 social/make_video.py <lesson id> [<lesson id> ...]
-Writes social/out/lesson-<id>.mp4 (and a -cover.jpg preview frame).
+Writes social/out/lesson-<id>.mp4 with original ambient music (social/ambient.py) (and a -cover.jpg preview frame).
 """
 import json, re, subprocess, sys, textwrap, urllib.request
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
+import ambient
+from scipy.io import wavfile
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
@@ -118,6 +121,7 @@ def render(lesson):
     background(lesson).save(tmp / "bg.png")
     text_layer(lesson, 1).save(tmp / "t1.png")
     text_layer(lesson, 2).save(tmp / "t2.png")
+    wavfile.write(tmp / "music.wav", ambient.SR, ambient.generate(lesson["id"], DUR))
     out = OUT / f"lesson-{lesson['id']}.mp4"
     frames = DUR * FPS
     fc = (
@@ -132,10 +136,10 @@ def render(lesson):
         "-loop", "1", "-framerate", str(FPS), "-t", str(DUR), "-i", str(tmp / "bg.png"),
         "-loop", "1", "-framerate", str(FPS), "-t", str(DUR), "-i", str(tmp / "t1.png"),
         "-loop", "1", "-framerate", str(FPS), "-t", str(DUR), "-i", str(tmp / "t2.png"),
-        "-f", "lavfi", "-t", str(DUR), "-i", "anullsrc=r=44100:cl=stereo",
+        "-i", str(tmp / "music.wav"),
         "-filter_complex", fc, "-map", "[v]", "-map", "3:a",
         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-r", str(FPS),
-        "-c:a", "aac", "-b:a", "96k", "-t", str(DUR), "-movflags", "+faststart", str(out),
+        "-c:a", "aac", "-b:a", "160k", "-t", str(DUR), "-movflags", "+faststart", str(out),
     ], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "8", "-i", str(out),
                     "-frames:v", "1", str(OUT / f"lesson-{lesson['id']}-cover.jpg")], check=True)
