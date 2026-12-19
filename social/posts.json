@@ -3,7 +3,7 @@
     "tiktok": "6b24d906b77058c0400af5ad",
     "youtube": "6b24dc16b77058c0400b3e9d"
   },
-  "backlog_next": 2,
+  "backlog_next": 3,
   "scheduled": [
     {
       "lesson": 30,
@@ -19,6 +19,18 @@
       "tiktok": "6b24ddc087fe2d6a447456ff",
       "youtube": null,
       "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7720860099417279757"
+    },
+    {
+      "lesson": 31,
+      "slot": "2026-12-20T08:00:00-08:00",
+      "tiktok": "6b26a0dc71b6616dbb0355a0",
+      "youtube": "6b26a0dd7424fca923e8ca84"
+    },
+    {
+      "lesson": 2,
+      "slot": "2026-12-20T20:00:00-08:00",
+      "tiktok": "6b26a0ddf5ecdd771cd0c5e1",
+      "youtube": null
     }
   ]
 }
