@@ -251,7 +251,7 @@ def story_plan(lesson):
 
 def render_segment(lesson, seg, idx, tmp):
     bg = tmp / f"s{idx}-bg.png"
-    background(lesson, seg["img"], max_luma=38).save(bg)
+    background(lesson, seg["img"], max_luma=48).save(bg)
     dur = sum(c[2] for c in seg["cards"])
     frames = round(dur * FPS)
     zoom = f"1+0.07*on/{frames}" if idx % 2 == 0 else f"1.07-0.07*on/{frames}"
