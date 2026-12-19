@@ -552,6 +552,9 @@
       }
     }
 
+    const isStory = l => l.type === 'story';
+    const tagOf = l => isStory(l) ? 'Wisdom in practice · ' + l.theme : l.theme;
+
     function renderLatest(l) {
       const hasImg = l.image && l.image.trim();
       const paras = l.body.split('\n\n').slice(0, 2).map(p => `<p>${p.trim()}</p>`).join('');
@@ -561,13 +564,13 @@
             ${hasImg
               ? `<img src="${l.image}" alt="${l.title}" loading="lazy" />`
               : `<img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=900&q=80&auto=format&fit=crop" alt="Wisdom" loading="lazy" />`}
-            <span class="latest-tag">${l.theme}</span>
+            <span class="latest-tag">${tagOf(l)}</span>
           </div>
           <div class="latest-text">
             <p class="latest-meta">${formatDate(l.date)}</p>
             <div class="latest-quote">${l.title}</div>
             <div class="latest-body">${paras}</div>
-            <a class="read-more" href="#" data-id="${l.id}">Read full lesson →</a>
+            <a class="read-more" href="#" data-id="${l.id}">${isStory(l) ? 'Read full story' : 'Read full lesson'} →</a>
           </div>
         </div>`;
       document.querySelector('.read-more').addEventListener('click', e => {
@@ -584,7 +587,7 @@
             ? `<img class="archive-card-img" src="${l.image}" alt="${l.title}" loading="lazy" />`
             : `<div class="archive-card-placeholder"><span>॥</span></div>`}
           <div class="archive-card-body">
-            <span class="archive-card-tag">${l.theme}</span>
+            <span class="archive-card-tag">${tagOf(l)}</span>
             <p class="archive-card-title">${l.title}</p>
             <span class="archive-card-date">${formatDate(l.date)}</span>
           </div>
@@ -601,13 +604,13 @@
       document.getElementById('modal-img-wrap').innerHTML = hasImg
         ? `<img class="modal-img" src="${l.image}" alt="${l.title}" />`
         : `<div class="modal-img-placeholder"></div>`;
-      document.getElementById('modal-tag').textContent = l.theme + ' · ' + formatDate(l.date);
+      document.getElementById('modal-tag').textContent = tagOf(l) + ' · ' + formatDate(l.date);
       document.getElementById('modal-title').textContent = l.title;
       document.getElementById('modal-text').innerHTML = l.body.split('\n\n').map(p => `<p>${p.trim()}</p>`).join('');
       const watch = [['tiktok', 'TikTok'], ['youtube', 'YouTube']]
         .filter(([k]) => l[k])
         .map(([k, name]) => `<a href="${l[k]}" target="_blank" rel="noopener">${name} ↗</a>`).join('');
-      document.getElementById('modal-watch').innerHTML = watch ? 'Watch this lesson:' + watch : '';
+      document.getElementById('modal-watch').innerHTML = watch ? (isStory(l) ? 'Watch this story:' : 'Watch this lesson:') + watch : '';
       document.getElementById('modal').classList.add('open');
       document.body.style.overflow = 'hidden';
     }

@@ -76,6 +76,14 @@ the newest ends up at the top.
 - Keep `lessons.json` as valid JSON, 2-space indentation, non-ASCII characters
   (—, ’, etc.) kept as they are.
 
+## "Wisdom in practice" stories
+
+Occasional true stories (a company or a well-known person) that illustrate a theme. Owner approves every draft before it is published; never publish one unasked.
+
+- Same entry format in `lessons.json`, plus `"type": "story"` and `"subject": "<Company or person> · <year>"`. Same id/date/image rules as lessons.
+- The site labels them "Wisdom in practice · <theme>"; `make_video.py` shows the series label and the subject.
+- Only settled, well-documented events. Verify every fact; no unverifiable quotes, no named suspects, no private lives of living people, nothing still unfolding or politically divisive. End with an "In essence:" line.
+
 ## Social posting (TikTok + YouTube via Buffer)
 
 - A daily scheduled task ("tarpitha-social-queue", 9 pm Pacific, on the owner's

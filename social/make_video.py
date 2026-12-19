@@ -94,11 +94,19 @@ def text_layer(lesson, part):
 
     if part == 1:
         label = ImageFont.truetype(F_LABEL, 30 * SS)
-        put(520 * SS, f"T A R P I T H A   ·   {lesson['theme'].upper()}", label, GOLD + (255,))
-        d.line([(cx - 60 * SS, 590 * SS), (cx + 60 * SS, 590 * SS)], fill=GOLD + (255,), width=2 * SS)
+        if lesson.get("type") == "story":
+            # "Wisdom in practice" stories: series label, then the subject (company/person, year).
+            put(470 * SS, "W I S D O M   I N   P R A C T I C E", label, GOLD + (255,))
+            if lesson.get("subject"):
+                put(530 * SS, lesson["subject"], ImageFont.truetype(F_ITALIC, 46 * SS), (240, 225, 200, 255))
+            top = 640
+        else:
+            put(520 * SS, f"T A R P I T H A   ·   {lesson['theme'].upper()}", label, GOLD + (255,))
+            top = 590
+        d.line([(cx - 60 * SS, top * SS), (cx + 60 * SS, top * SS)], fill=GOLD + (255,), width=2 * SS)
         font, lines = fit(d, lesson["title"], F_TITLE, 900, 7, 84, 52)
         lh = font.size * 1.28
-        y = 650 * SS
+        y = (top + 60) * SS
         for line in lines:
             put(y, line, font, (255, 252, 245, 255))
             y += lh
