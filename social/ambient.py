@@ -70,6 +70,8 @@ def generate(seed, seconds):
     key = KEYS[seed % len(KEYS)]
     prog = PROGRESSIONS[(seed // len(KEYS)) % len(PROGRESSIONS)]
     total = int(seconds * SR)
+    # Longer pieces (story videos) cycle the progression so chords keep changing every ~3 s.
+    prog = prog * max(1, round(seconds / (3 * len(prog))))
     seg = total // len(prog)
     overlap = int(1.5 * SR)
     pad = np.zeros(total + overlap)
@@ -85,8 +87,9 @@ def generate(seed, seconds):
     pad = sosfilt(butter(2, 1400, "low", fs=SR, output="sos"), pad)
 
     mel = np.zeros(total)
-    times = np.sort(rng.uniform(1.5, seconds - 2.5, size=5))
-    notes = rng.choice(PENTATONIC, size=5)
+    n_bells = max(5, round(seconds * 5 / 12))
+    times = np.sort(rng.uniform(1.5, seconds - 2.5, size=n_bells))
+    notes = rng.choice(PENTATONIC, size=n_bells)
     for tt, deg in zip(times, notes):
         s = int(tt * SR)
         n = min(int(3 * SR), total - s)

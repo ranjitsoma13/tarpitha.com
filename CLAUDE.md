@@ -81,7 +81,8 @@ the newest ends up at the top.
 Occasional true stories (a company or a well-known person) that illustrate a theme. Owner approves every draft before it is published; never publish one unasked.
 
 - Same entry format in `lessons.json`, plus `"type": "story"` and `"subject": "<Company or person> · <year>"`. Same id/date/image rules as lessons.
-- The site labels them "Wisdom in practice · <theme>"; `make_video.py` shows the series label and the subject.
+- Images: `image` plus `"images": [<url>, <url>]` — 2–3 different verified Unsplash photos in all, matching the story's paragraphs.
+- The site labels them "Wisdom in practice · <theme>". `make_video.py` renders the WHOLE story (title card, every paragraph in readable chunks, the "In essence" line) over those images, one per paragraph, crossfading; length follows the text (~60–90 s, fine for TikTok and YouTube Shorts). Owner requires the full story in every story video.
 - Only settled, well-documented events. Verify every fact; no unverifiable quotes, no named suspects, no private lives of living people, nothing still unfolding or politically divisive. End with an "In essence:" line.
 
 ## Social posting (TikTok + YouTube via Buffer)
