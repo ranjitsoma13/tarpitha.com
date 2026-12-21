@@ -3,7 +3,7 @@
     "tiktok": "6b24d906b77058c0400af5ad",
     "youtube": "6b24dc16b77058c0400b3e9d"
   },
-  "backlog_next": 3,
+  "backlog_next": 4,
   "scheduled": [
     {
       "lesson": 30,
@@ -24,12 +24,27 @@
       "lesson": 31,
       "slot": "2026-12-20T08:00:00-08:00",
       "tiktok": "6b26a0dc71b6616dbb0355a0",
-      "youtube": "6b26a0dd7424fca923e8ca84"
+      "youtube": "6b26a0dd7424fca923e8ca84",
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7721417319020350733",
+      "youtube_url": "https://www.youtube.com/shorts/GB5S8jKnfsg"
     },
     {
       "lesson": 2,
       "slot": "2026-12-20T20:00:00-08:00",
       "tiktok": "6b26a0ddf5ecdd771cd0c5e1",
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7721602342918950157"
+    },
+    {
+      "lesson": 33,
+      "slot": "2026-12-21T08:00:00-08:00",
+      "tiktok": "6b28b58c544619e16060d59f",
+      "youtube": "6b28b58d69ca630ae274d97f"
+    },
+    {
+      "lesson": 3,
+      "slot": "2026-12-21T20:00:00-08:00",
+      "tiktok": "6b28b58d69ca630ae274d98f",
       "youtube": null
     }
   ]
