@@ -126,54 +126,111 @@
       "lesson": 38,
       "slot": "2026-12-24T08:00:00-08:00",
       "tiktok": "6b2ca923fbf01ead73efb9f1",
-      "youtube": "6b2ca92419ced2050a92fedc"
+      "youtube": "6b2ca92419ced2050a92fedc",
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7722901487910669582",
+      "youtube_url": "https://www.youtube.com/shorts/-V7YZdUczFo"
     },
     {
       "lesson": 12,
       "slot": "2026-12-24T20:00:00-08:00",
       "tiktok": "6b2ca924f4651c6202d6df9e",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7723086788247506190"
     },
     {
       "lesson": 13,
       "slot": "2026-12-24T10:00:00-08:00",
       "tiktok": "6b2d0a13cf4001168b75ca4d",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7722932257937313037"
     },
     {
       "lesson": 14,
       "slot": "2026-12-24T12:00:00-08:00",
       "tiktok": "6b2d0a1419ced2050ab21202",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7722963152370994445"
     },
     {
       "lesson": 15,
       "slot": "2026-12-24T14:00:00-08:00",
       "tiktok": "6b2d0a14f4651c6202f6445f",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7722993880970448141"
     },
     {
       "lesson": 16,
       "slot": "2026-12-24T16:00:00-08:00",
       "tiktok": "6b2d0a15a67e7d5caa8e2fe4",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7723024779397172494"
     },
     {
       "lesson": 17,
       "slot": "2026-12-24T18:00:00-08:00",
       "tiktok": "6b2d0a15b187c1e57cbbeace",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7723055785445526798"
     },
     {
       "lesson": 18,
       "slot": "2026-12-24T21:00:00-08:00",
       "tiktok": "6b2d0a1619ced2050ab213a3",
-      "youtube": null
+      "youtube": null,
+      "tiktok_url": "https://www.tiktok.com/@divinetarpitha/video/7723102184971324686"
     },
     {
       "lesson": 19,
       "slot": "2026-12-24T22:00:00-08:00",
       "tiktok": "6b2d0a17cf4001168b75cbdd",
+      "youtube": null
+    },
+    {
+      "lesson": 40,
+      "slot": "2026-12-25T08:00:00-08:00",
+      "tiktok": "6b2dfb669150bd720a1c6d48",
+      "youtube": "6b2dfb866a8dfd2bf7a326ce"
+    },
+    {
+      "lesson": 20,
+      "slot": "2026-12-25T10:00:00-08:00",
+      "tiktok": "6b2dfb871190b2fe847452c9",
+      "youtube": null
+    },
+    {
+      "lesson": 21,
+      "slot": "2026-12-25T12:00:00-08:00",
+      "tiktok": "6b2dfb889150bd720a1c7828",
+      "youtube": null
+    },
+    {
+      "lesson": 22,
+      "slot": "2026-12-25T14:00:00-08:00",
+      "tiktok": "6b2dfb893b7750b7ea6ab0d3",
+      "youtube": null
+    },
+    {
+      "lesson": 23,
+      "slot": "2026-12-25T16:00:00-08:00",
+      "tiktok": "6b2dfb893b7750b7ea6ab0db",
+      "youtube": null
+    },
+    {
+      "lesson": 24,
+      "slot": "2026-12-25T18:00:00-08:00",
+      "tiktok": "6b2dfb8a1444d0e1aa280d76",
+      "youtube": null
+    },
+    {
+      "lesson": 25,
+      "slot": "2026-12-25T20:00:00-08:00",
+      "tiktok": "6b2dfb8a2b0a871074ae89fc",
+      "youtube": null
+    },
+    {
+      "lesson": 26,
+      "slot": "2026-12-25T22:00:00-08:00",
+      "tiktok": "6b2dfb8b1444d0e1aa280ddc",
       "youtube": null
     }
   ]
